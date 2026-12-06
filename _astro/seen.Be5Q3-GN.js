@@ -1,0 +1,1 @@
+var e=`seen-sections`;function t(t){try{let n=JSON.parse((t??localStorage).getItem(e)??`[]`);return new Set(Array.isArray(n)?n.filter(e=>typeof e==`string`):[])}catch{return new Set}}function n(n,r){let i=t(r);i.add(n);try{(r??localStorage).setItem(e,JSON.stringify([...i]))}catch{}}export{n,t};

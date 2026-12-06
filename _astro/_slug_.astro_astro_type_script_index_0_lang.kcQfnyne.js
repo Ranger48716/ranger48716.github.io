@@ -1,0 +1,1 @@
+import{n as e}from"./seen.Be5Q3-GN.js";var t=document.querySelector(`[data-section-slug]`)?.dataset.sectionSlug;t&&e(t);
